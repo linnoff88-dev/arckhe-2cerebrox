@@ -21,7 +21,7 @@ via `fs`, lê/sintetiza delegando ao Claude). Já tem:
 | **Modo autônomo / cron** | `dist/schedule-cli.js create "PROMPT" "CRON"` — tarefas agendadas que rodam o Claude | ✅ **existe** |
 | **Painel / dashboard** | `dist/dashboard.js` + `dashboard-html.js` (+ assets de preview) | ✅ **existe** |
 | **Memória estruturada** | SQLite `store/openpcbot.db`, tabela `memories(content, sector, salience, …)` + sessions + token_usage | ✅ **existe** (já com setores!) |
-| **Conectores** | Telegram nativo, **WhatsApp bridge**, voz (inemaVOX/Whisper), Gmail, Google Calendar, Skool, YouTube/TikTok | ✅ **muitos** |
+| **Conectores** | Telegram nativo, **WhatsApp bridge**, voz (arckheVOX/Whisper), Gmail, Google Calendar, Skool, YouTube/TikTok | ✅ **muitos** |
 | **Multi-agente** | `agents/{comms,content,ops,research}/` (agent.yaml + CLAUDE.md) + `_template` | ✅ **existe** |
 | **Vault second-brain** | `vault-template/` (inbox/daily/projects/research/archive + memory.md) + skills `daily`/`tldr`/`file-intel`/`vault-setup` | ✅ (mas é o **vault plano**, não 3 cérebros) |
 | **Sem comando (triggers naturais)** | regex em `bot.ts` ("guarda isso", "salva no brain") salva direto no inbox | ✅ parcial |
@@ -57,7 +57,7 @@ O openpcbot já tem **agentes especializados** (comms, content, ops, research). 
 - `research` → destila fontes pro **Conhecimento** (`/nota`)
 - `ops` → roteia inbox, arquiva, roda saúde (**Projeto**)
 - `comms` → conectores de mensageria (ingestão pro `0-inbox/`)
-- `content` → usa o cérebro pra produzir (ponte com o portal/INEMA)
+- `content` → usa o cérebro pra produzir (ponte com o portal/ARCKHé AI)
 Cada um **governado pela mesma POLICY**. Isso é algo que nem o intelecto nem os
 projetos do gating têm.
 
@@ -79,13 +79,13 @@ projetos do gating têm.
 — já tem quase tudo e roda no seu Linux; falta só os 3 cérebros + a política. O
 **intelecto** é a base mais limpa se o objetivo for um produto **enxuto e portável**
 pra distribuir (menos peças, código legível). Não são excludentes: o **formato de
-cérebro** (pasta `.md` + SQLite) pode ser **o mesmo** nos dois, com o `cerebro-inema`
+cérebro** (pasta `.md` + SQLite) pode ser **o mesmo** nos dois, com o `cerebro-arckhe`
 (Claude Code) como terceiro frontend. Um cérebro, três frontends.
 
 ## Plano em fases (openpcbot)
 - **F0 — vault → 3 cérebros:** migrar `vault-template/` e o `vault-setup` pra estrutura
   dos 3 cérebros; etiquetar `memories.sector` por cérebro. Instalar as skills
-  `triagem`/`nota`/`socratica` (do `cerebro-inema`) em `~/.claude/skills/`.
+  `triagem`/`nota`/`socratica` (do `cerebro-arckhe`) em `~/.claude/skills/`.
 - **F1 — política (o diferencial):** `POLICY.md` + gate consultado por toda ação
   autônoma (cron + triggers) + fila de aprovação no Telegram.
 - **F2 — autonomia governada:** registrar jobs no `schedule-cli` (triagem da inbox,
@@ -96,7 +96,7 @@ cérebro** (pasta `.md` + SQLite) pode ser **o mesmo** nos dois, com o `cerebro-
 
 ## Perguntas em aberto
 1. **Host único ou os dois?** Voto: prototipar no **openpcbot** (rápido, Linux), manter
-   o **formato de cérebro** compatível com intelecto e cerebro-inema.
+   o **formato de cérebro** compatível com intelecto e cerebro-arckhe.
 2. **`memories.sector`** já existe — usar pra marcar cérebro (projeto/self/conhecimento)
    ou criar coluna nova? (provável: reusar `sector`).
 3. **Política x triggers naturais:** hoje "guarda isso" salva direto. Sob POLICY isso

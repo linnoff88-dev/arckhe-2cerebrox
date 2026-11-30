@@ -10,23 +10,23 @@
 | # | Projeto | Origem |
 |---|---|---|
 | 1 | `Luispitik/claude-code-second-brain` | GitHub |
-| 2 | `inematds/second-brain` | GitHub |
+| 2 | `linnoff88-dev/second-brain` | GitHub |
 | 3 | `/home/nmaldaner/projetos/second-brain` | Local |
 
-**Achado-chave:** o projeto **local é idêntico ao `inematds/second-brain`** — `diff -rq` deu zero diferenças, e os remotes apontam pra `inematds` (e `origin → earlyaidopters`). Ou seja, não são 3 projetos distintos: são **2 abordagens diferentes**, e o local é uma cópia/fork da abordagem do inematds (traduzida pra PT-BR, com suporte Linux).
+**Achado-chave:** o projeto **local é idêntico ao `linnoff88-dev/second-brain`** — `diff -rq` deu zero diferenças, e os remotes apontam pra `linnoff88-dev` (e `origin → earlyaidopters`). Ou seja, não são 3 projetos distintos: são **2 abordagens diferentes**, e o local é uma cópia/fork da abordagem do linnoff88-dev (traduzida pra PT-BR, com suporte Linux).
 
 ### Linhagem completa (quem veio de quem)
 
-O upstream real é o **`earlyaidopters/second-brain`** (⭐ 176, `fork: false`) — é dele que o `setup.sh` baixa via `raw.githubusercontent.com/earlyaidopters/...`. O `inematds` (e o local) é um fork dele.
+O upstream real é o **`earlyaidopters/second-brain`** (⭐ 176, `fork: false`) — é dele que o `setup.sh` baixa via `raw.githubusercontent.com/earlyaidopters/...`. O `linnoff88-dev` (e o local) é um fork dele.
 
 ```
 earlyaidopters/second-brain   ← ORIGINAL (inglês, mac/Windows, 176⭐)
         │  fork
         ▼
-inematds/second-brain  ≡  ~/projetos/second-brain   ← FORK (PT-BR + Linux + research/)
+linnoff88-dev/second-brain  ≡  ~/projetos/second-brain   ← FORK (PT-BR + Linux + research/)
 ```
 
-O fork **não mudou o motor** — `diff` mostrou que as 4 skills (`daily`, `tldr`, `file-intel`, `vault-setup`), os scripts Python (Gemini), o `vault-template/` e o `CLAUDE.md` são **byte-a-byte idênticos**. Só diferem: `README.md` (inglês → PT), adição de `README.pt-BR.md` e `research/`, e `setup.sh`/`setup.ps1` (ganharam suporte Linux). Então, das três entradas da tabela acima, **duas (inematds e local) são o mesmo fork**, e ambas descendem do `earlyaidopters`. Resta uma única filosofia *raw→LLM→wiki* nessa linhagem — `Luispitik` é a outra (conversa pura).
+O fork **não mudou o motor** — `diff` mostrou que as 4 skills (`daily`, `tldr`, `file-intel`, `vault-setup`), os scripts Python (Gemini), o `vault-template/` e o `CLAUDE.md` são **byte-a-byte idênticos**. Só diferem: `README.md` (inglês → PT), adição de `README.pt-BR.md` e `research/`, e `setup.sh`/`setup.ps1` (ganharam suporte Linux). Então, das três entradas da tabela acima, **duas (linnoff88-dev e local) são o mesmo fork**, e ambas descendem do `earlyaidopters`. Resta uma única filosofia *raw→LLM→wiki* nessa linhagem — `Luispitik` é a outra (conversa pura).
 
 ---
 
@@ -37,15 +37,15 @@ O fork **não mudou o motor** — `diff` mostrou que as 4 skills (`daily`, `tldr
 | Projeto | O que é, em 1 frase |
 |---|---|
 | **Luispitik/claude-code-second-brain** | Um **prompt só** que você cola no Claude Code; ele te entrevista e monta a estrutura de pastas de memória. Sem instalação, sem scripts. |
-| **inematds/second-brain** | Um **sistema instalável** (Obsidian + Claude Code + Python/Gemini) que lê seus arquivos reais e vira memória. Com setup, skills e scripts. |
-| **local `~/projetos/second-brain`** | = **cópia do inematds** (mesmos arquivos, traduzido p/ PT-BR, com suporte Linux). |
+| **linnoff88-dev/second-brain** | Um **sistema instalável** (Obsidian + Claude Code + Python/Gemini) que lê seus arquivos reais e vira memória. Com setup, skills e scripts. |
+| **local `~/projetos/second-brain`** | = **cópia do linnoff88-dev** (mesmos arquivos, traduzido p/ PT-BR, com suporte Linux). |
 
 ### A ideia que os dois compartilham
 Ambos partem do mesmo truque: **o Claude Code lê os arquivos do diretório no início de cada sessão → esses arquivos *são* a memória.** A diferença é o *quanto de maquinário* cada um coloca em volta disso.
 
 ### Comparação detalhada
 
-| Critério | **Luispitik** | **inematds / local** |
+| Critério | **Luispitik** | **linnoff88-dev / local** |
 |---|---|---|
 | **Como instala** | Cola `PROMPT.md` numa pasta vazia. Nada mais. | `curl … setup.sh` ou clona o repo e roda `./setup.sh` (mac/win/linux). |
 | **Peso / dependências** | Zero. Só o Claude Code. | Python, `requirements.txt`, API do Gemini, Obsidian. |
@@ -59,11 +59,11 @@ Ambos partem do mesmo truque: **o Claude Code lê os arquivos do diretório no i
 
 ### Como escolher
 - **Quer leve, rápido, "assistente que me conhece" sem instalar nada** → **Luispitik**. É literalmente um prompt.
-- **Quer ingerir documentos de verdade (PDFs, planilhas) e organizar num vault Obsidian** → **inematds / local**. Mais poderoso, mas pede Python + chave do Gemini.
-- O **local** não é um terceiro caminho: é o inematds traduzido. Já tem inclusive um `research/analise-second-brain.md` dentro dele.
+- **Quer ingerir documentos de verdade (PDFs, planilhas) e organizar num vault Obsidian** → **linnoff88-dev / local**. Mais poderoso, mas pede Python + chave do Gemini.
+- O **local** não é um terceiro caminho: é o linnoff88-dev traduzido. Já tem inclusive um `research/analise-second-brain.md` dentro dele.
 
 ### Resumo honesto
-São **filosofias opostas do mesmo conceito**: Luispitik aposta em *minimalismo* (prompt → memória conversacional), inematds aposta em *tooling* (instalador → vault + extração de arquivos). Nenhum é "melhor" — Luispitik ganha em simplicidade e zero-fricção; inematds ganha em capacidade real de processar e arquivar conteúdo. O local é o lado "tooling", em PT-BR.
+São **filosofias opostas do mesmo conceito**: Luispitik aposta em *minimalismo* (prompt → memória conversacional), linnoff88-dev aposta em *tooling* (instalador → vault + extração de arquivos). Nenhum é "melhor" — Luispitik ganha em simplicidade e zero-fricção; linnoff88-dev ganha em capacidade real de processar e arquivar conteúdo. O local é o lado "tooling", em PT-BR.
 
 ---
 
@@ -75,12 +75,12 @@ Busca por estrelas (`gh search`). Separado do mais parecido com os seus até o p
 
 | ⭐ | Repo | O que é |
 |---|---|---|
-| **7.085** | `AgriciDaniel/claude-obsidian` | Second brain auto-organizável p/ Obsidian + Claude Code. Joga qualquer fonte, o Claude lê, linka e arquiva. **Líder do nicho exato do inematds.** |
+| **7.085** | `AgriciDaniel/claude-obsidian` | Second brain auto-organizável p/ Obsidian + Claude Code. Joga qualquer fonte, o Claude lê, linka e arquiva. **Líder do nicho exato do linnoff88-dev.** |
 | **3.410** | `agenticnotetaking/arscontexta` | Plugin do Claude Code que gera um sistema de conhecimento individual a partir da conversa. **Mesma filosofia "entrevista" do Luispitik.** |
 | **2.976** | `SamurAIGPT/llm-wiki-agent` | Base de conhecimento que se constrói sozinha; Claude/Codex/Gemini lê as fontes. |
 | **2.534** | `eugeniughelbur/obsidian-second-brain` | Skill cross-CLI (Claude Code, Codex, Gemini) que transforma o vault Obsidian em cérebro vivo. |
-| **1.524** | `ballred/obsidian-claude-pkm` | Starter kit completo Obsidian + Claude Code. **Praticamente o que o `setup.sh` do inematds entrega.** |
-| **777** | `coleam00/second-brain-skills` | Coleção de Claude Skills pra virar second brain. **Mesma ideia das 4 skills do inematds.** |
+| **1.524** | `ballred/obsidian-claude-pkm` | Starter kit completo Obsidian + Claude Code. **Praticamente o que o `setup.sh` do linnoff88-dev entrega.** |
+| **777** | `coleam00/second-brain-skills` | Coleção de Claude Skills pra virar second brain. **Mesma ideia das 4 skills do linnoff88-dev.** |
 | **605** | `coleam00/second-brain-starter` | Skill que gera um PRD personalizado pra um second brain proativo. |
 | **557** | `henrydaum/second-brain` | Framework agêntico = "SO" usando inteligência de arquivos locais + workflows. |
 | **547** | `huytieu/COG-second-brain` | Cérebro auto-evolutivo com 17 skills, 6 worker agents e CRM de pessoas. |
@@ -106,7 +106,7 @@ Busca por estrelas (`gh search`). Separado do mais parecido com os seus até o p
 | **426** | `aristoapp/awesome-second-brain` | Lista curada focada em second brain auto-evolutivo p/ agentes de IA. |
 
 ### Onde os seus se encaixam
-- O **inematds / local** (Obsidian + Claude Code + scripts) compete direto com `AgriciDaniel/claude-obsidian` (7k ⭐) e `ballred/obsidian-claude-pkm` (1.5k ⭐) — mesma proposta, mais maduros.
+- O **linnoff88-dev / local** (Obsidian + Claude Code + scripts) compete direto com `AgriciDaniel/claude-obsidian` (7k ⭐) e `ballred/obsidian-claude-pkm` (1.5k ⭐) — mesma proposta, mais maduros.
 - O **Luispitik** (prompt-only que entrevista) é a mesma filosofia de `arscontexta` (3.4k ⭐) e `coleam00/second-brain-starter` (605 ⭐).
 - **Diferencial que os grandes não têm e o local tem:** PT-BR + suporte Linux. Os top do nicho são quase todos em inglês.
 
@@ -135,7 +135,7 @@ Não é concorrente. É uma **camada abaixo** — fundação que os seus poderia
 
 ```
 ┌─────────────────────────────────────────────┐
-│  inematds/local  ·  Luispitik  ·  arscontexta │  ← O CÉREBRO
+│  linnoff88-dev/local  ·  Luispitik  ·  arscontexta │  ← O CÉREBRO
 │  (organizam, entrevistam, ingerem, arquivam) │     "o quê / como organizar"
 ├─────────────────────────────────────────────┤
 │            kepano/obsidian-skills            │  ← AS MÃOS
@@ -144,13 +144,13 @@ Não é concorrente. É uma **camada abaixo** — fundação que os seus poderia
 └─────────────────────────────────────────────┘
 ```
 
-Comparando com as **4 skills do inematds** (`daily`, `tldr`, `file-intel`, `vault-setup`):
-- As do inematds são de **fluxo/organização** (resumir conversa, processar pasta com Gemini, montar vault).
+Comparando com as **4 skills do linnoff88-dev** (`daily`, `tldr`, `file-intel`, `vault-setup`):
+- As do linnoff88-dev são de **fluxo/organização** (resumir conversa, processar pasta com Gemini, montar vault).
 - As do kepano são de **sintaxe/formato** (gerar callout válido, montar `.base`, usar o CLI).
 - **Se complementam:** `file-intel` ingere PDFs → `obsidian-markdown`/`obsidian-bases` garantiriam nota com wikilinks e properties corretos. `defuddle` substituiria bem qualquer fetch de web no pipeline.
 
 ### Resumo
-Os outros competem pelo "ser o cérebro". O **kepano/obsidian-skills é a infraestrutura oficial do Obsidian pra IA** — não compete com o inematds, **fortaleceria** ele. Pra evoluir o local: instalar o plugin do kepano por baixo e deixar as skills próprias focarem só no fluxo.
+Os outros competem pelo "ser o cérebro". O **kepano/obsidian-skills é a infraestrutura oficial do Obsidian pra IA** — não compete com o linnoff88-dev, **fortaleceria** ele. Pra evoluir o local: instalar o plugin do kepano por baixo e deixar as skills próprias focarem só no fluxo.
 
 ---
 
@@ -194,7 +194,7 @@ Ele **não é contra a wiki do Obsidian** — é contra *você ser o office-boy 
 | **Posse / durabilidade** | Os dados crus são seus; a "inteligência" depende do modelo. | `.md` seus, duram décadas, funcionam sem IA. |
 | **Brilha em** | Sintetizar e conectar (serendipidade). | Precisão, permanência, fonte de verdade. |
 
-**Onde isso aparece nos projetos:** a lógica raw→LLM→wiki **é literalmente** o `SamurAIGPT/llm-wiki-agent`, o `AgriciDaniel/claude-obsidian` e o **`file-intel` do inematds/local** (pasta de PDFs → a LLM gera notas prontas pro Obsidian). O local **já é** "o jeito Karpathy" em PT-BR — falta fechar a alça (a wiki gerada virar contexto da próxima rodada) e garantir `.md` válido.
+**Onde isso aparece nos projetos:** a lógica raw→LLM→wiki **é literalmente** o `SamurAIGPT/llm-wiki-agent`, o `AgriciDaniel/claude-obsidian` e o **`file-intel` do linnoff88-dev/local** (pasta de PDFs → a LLM gera notas prontas pro Obsidian). O local **já é** "o jeito Karpathy" em PT-BR — falta fechar a alça (a wiki gerada virar contexto da próxima rodada) e garantir `.md` válido.
 
 **Resumo:** LLM-cérebro = *baixo esforço, alta síntese, baixa garantia*; Obsidian manual = *alto esforço, alta precisão, permanente*. A combinação (Obsidian = memória + LLM = mente) pega o melhor dos dois e é o desenho dos second brains modernos.
 
@@ -257,14 +257,14 @@ O graphify encaixa num lugar **diferente** de tudo acima — não é "o cérebro
 Ele responde **a metade que faltava no loop** — *"como a LLM recupera de uma pilha grande sem reler tudo"*. Karpathy/Obsidian resolvem isso fazendo uma **wiki de notas**; o graphify resolve fazendo um **grafo + MCP que o agente consulta**. É RAG-por-grafo, não wiki-por-notas.
 
 ### A resposta pro caso do local
-- **Conhecimento pessoal / notas que você navega** (caso do inematds/local) → stack certo é **Obsidian + kepano**. graphify aqui é overkill/desalinhado: entrega grafo pra *agente consultar*, não wiki *pra você ler*.
+- **Conhecimento pessoal / notas que você navega** (caso do linnoff88-dev/local) → stack certo é **Obsidian + kepano**. graphify aqui é overkill/desalinhado: entrega grafo pra *agente consultar*, não wiki *pra você ler*.
 - **Codebase que o agente precisa entender** → graphify é **o melhor da lista pra isso** (é a função dele). Nenhum second brain de notas faz call-flow/PR-impact.
 - **Podem coexistir:** Obsidian/kepano = memória voltada pra **você**; graphify = índice de recuperação voltado pro **agente**, sobre os mesmos arquivos (ou sobre código).
 
 ### O mapa completo das camadas
 
 ```
-ORGANIZAÇÃO   Luispitik · inematds/local · arscontexta   ← o quê / como organizar (o cérebro)
+ORGANIZAÇÃO   Luispitik · linnoff88-dev/local · arscontexta   ← o quê / como organizar (o cérebro)
 FORMATO       kepano/obsidian-skills                     ← escrever .md/.base/.canvas válidos (as mãos)
 RECUPERAÇÃO   graphify                                   ← grafo + MCP que o agente consulta (a busca)
 VISUALIZAÇÃO  brain-map                                  ← grafo bonito que o humano explora (a vista)
@@ -332,7 +332,7 @@ Misturar os três incha o cérebro: coisa estável (valor) no meio de coisa vol�
 
 | Cérebro | Como organizar | Ferramenta | A LLM brilha... |
 |---|---|---|---|
-| **1. Projeto** | log datado + pasta por projeto | vault inematds (`projects/`, `daily/`, `tldr`) | **registrando fiel** (decisão+razão+data) |
+| **1. Projeto** | log datado + pasta por projeto | vault linnoff88-dev (`projects/`, `daily/`, `tldr`) | **registrando fiel** (decisão+razão+data) |
 | **2. Self** | poucos arquivos de valor + grafo de ideias | Obsidian (links/serendipidade) + LLM socrática | **pensando junto** (te confronta, levanta contradição) |
 | **3. Conhecimento** | raw → LLM → wiki, e consultar | `file-intel` + kepano + graphify/Bases | **organizando e recuperando** (raw→wiki, query) |
 
@@ -343,12 +343,12 @@ Três cérebros: **Projeto (episódico)** · **Self (identidade/reflexão)** · 
 
 ## 9. Conclusão geral
 
-1. **Local = inematds** (fork PT-BR/Linux). Não é projeto independente.
-2. **Três posições, não duas:** conversa pura (Luispitik) · raw→LLM→wiki (Karpathy: inematds, claude-obsidian, llm-wiki-agent) · Obsidian manual. O local está na posição Karpathy.
+1. **Local = linnoff88-dev** (fork PT-BR/Linux). Não é projeto independente.
+2. **Três posições, não duas:** conversa pura (Luispitik) · raw→LLM→wiki (Karpathy: linnoff88-dev, claude-obsidian, llm-wiki-agent) · Obsidian manual. O local está na posição Karpathy.
 3. **Mercado validado e concorrido** — de 35k⭐ (khoj) a dezenas de variações Claude Code + Obsidian.
 4. **Diferencial do local:** PT-BR + Linux (raro no nicho).
 5. **kepano/obsidian-skills** não é rival — é fundação. Entrega o que falta (grafo linkado + bases) e fecha a alça do loop Karpathy.
-6. **Quatro camadas distintas, não concorrentes:** organização (Luispitik/inematds) · formato (kepano) · recuperação (graphify, p/ agente) · visualização (brain-map, p/ humano). graphify é code-first; brain-map é a vista/demo (menor peso funcional).
+6. **Quatro camadas distintas, não concorrentes:** organização (Luispitik/linnoff88-dev) · formato (kepano) · recuperação (graphify, p/ agente) · visualização (brain-map, p/ humano). graphify é code-first; brain-map é a vista/demo (menor peso funcional).
 7. **Três tipos de cérebro** (Projeto/Self/Conhecimento) é o frame que organiza tudo: cada um quer espaço, regra e ferramenta próprios — não misturar.
 
 ### Próximos passos sugeridos

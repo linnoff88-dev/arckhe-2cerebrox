@@ -10,11 +10,11 @@ A pergunta central: **qual a melhor forma de montar um "segundo cérebro" usando
 
 1. **Três filosofias de second brain:**
    - *Conversa pura* (prompt que te entrevista, ex. `Luispitik/claude-code-second-brain`)
-   - *raw → LLM → wiki* (a LLM lê o cru e organiza a wiki — a "linha Karpathy", ex. `inematds/second-brain`, `AgriciDaniel/claude-obsidian`)
+   - *raw → LLM → wiki* (a LLM lê o cru e organiza a wiki — a "linha Karpathy", ex. `linnoff88-dev/second-brain`, `AgriciDaniel/claude-obsidian`)
    - *Obsidian manual* (você cura os links à mão — Zettelkasten clássico)
 
 2. **Três camadas, não concorrentes:**
-   - **Organização** (o cérebro): Luispitik, inematds
+   - **Organização** (o cérebro): Luispitik, linnoff88-dev
    - **Formato** (as mãos): `kepano/obsidian-skills` — escrever `.md`/`.base`/`.canvas` válidos
    - **Recuperação** (a busca): `safishamsi/graphify` — grafo + MCP que o agente consulta (code-first)
 

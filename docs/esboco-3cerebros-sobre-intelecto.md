@@ -1,7 +1,7 @@
 # Esboço: `3cerebros` evoluindo a partir do `intelecto`
 
 > Arquitetura proposta. Não é build — é o desenho. Baseado na **arquitetura real**
-> do `inematds/intelecto` (lida em 2026-06-20), não em palpite.
+> do `linnoff88-dev/intelecto` (lida em 2026-06-20), não em palpite.
 > Liga com [[ideia-3cerebros-portavel]] (gating) e [[estrutura-3-cerebros]].
 
 ## Por que o intelecto é a base certa
@@ -31,13 +31,13 @@ E o **roadmap do próprio intelecto** já lista: `tools/cron.py` (autonomia),
                 └───────────────┬───────────────────┬───────────────┘
                                 │                   │
                  ┌──────────────┴───┐      ┌────────┴──────────────┐
-                 │  cerebro-inema    │      │      intelecto         │
+                 │  cerebro-arckhe    │      │      intelecto         │
                  │  (Claude Code,    │      │  (agente Python 24/7,  │
                  │   por comando,    │      │   Telegram, autônomo)  │
                  │   Agent Skills)   │      │                        │
                  └───────────────────┘      └────────────────────────┘
 ```
-O `cerebro-inema` (que já construímos) é o **frontend Claude-Code, por comando**.
+O `cerebro-arckhe` (que já construímos) é o **frontend Claude-Code, por comando**.
 O `intelecto` é o **frontend standalone, autônomo, always-on**. O `3cerebros` é a
 **unificação**: os dois leem/escrevem o **mesmo formato de cérebro** (pasta `.md` +
 `memory.db`), e ganham por cima a **política de automação** (o gap real do gating).
@@ -92,7 +92,7 @@ workspace/                          (já existe, .md)
 
 ## Plano em fases (piggyback no roadmap do intelecto)
 - **Fase 0 — formato:** definir a pasta `workspace/` dos 3 cérebros + categorias do
-  `memory.db`. Fazer o `cerebro-inema` e o `intelecto` lerem o mesmo layout.
+  `memory.db`. Fazer o `cerebro-arckhe` e o `intelecto` lerem o mesmo layout.
 - **Fase 1 — política (o diferencial):** `POLICY.md` + entrevista no wizard +
   policy-engine no `safety.py`/`loop.py`. Entregável testável sozinho.
 - **Fase 2 — autonomia:** `tools/cron.py` (roadmap) → jobs de triagem, briefing diário,
@@ -104,7 +104,7 @@ workspace/                          (já existe, .md)
 
 ## Perguntas em aberto (pra pensar)
 1. **`3cerebros` = repo novo ou branch/v2 do `intelecto`?** Voto: **evoluir o intelecto**
-   (preenche o roadmap dele) e deixar `cerebro-inema` como o frontend Claude-Code.
+   (preenche o roadmap dele) e deixar `cerebro-arckhe` como o frontend Claude-Code.
 2. **macOS-only:** o intelecto usa `launchd` + UUID de hardware (Fernet). Pra Linux
    (sua máquina) precisa de `systemd` + outra derivação de chave. Quanto custa portar?
 3. **Painel:** local-only (gera HTML on-demand, fiel à filosofia "sem web") vs serviço.

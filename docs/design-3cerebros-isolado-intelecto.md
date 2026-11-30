@@ -17,7 +17,7 @@
                 │ incorporado via repo (submodule / pip / npm / MCP)
    ┌────────────┼─────────────┬───────────────────────┐
    ▼            ▼             ▼                       ▼
-intelecto   openpcbot   cerebro-inema           sistema de terceiros
+intelecto   openpcbot   cerebro-arckhe           sistema de terceiros
 (jarvis,    (bot TS)    (Claude Code)           (qualquer agente)
  o "corpo")
 ```
@@ -39,7 +39,7 @@ jarvis** que o incorpora. Outros sistemas incorporam o mesmo repo do seu jeito.
 │   └── ingest/              # importadores: chatgpt_export, telegram, email, …
 ├── sdk/
 │   ├── python/              # `pip install cerebros` — cliente fino sobre core/
-│   └── ts/                  # `npm i @inema/cerebros` — idem p/ hosts TS (openpcbot)
+│   └── ts/                  # `npm i @arckhe/cerebros` — idem p/ hosts TS (openpcbot)
 ├── mcp/
 │   └── server.py            # expõe o Brain como MCP server (qualquer runtime pluga)
 ├── skills/                  # Agent Skills (Claude/Codex/…): triagem, nota, socratica
@@ -94,7 +94,7 @@ inteligência de memória/organização/autonomia governada** vem do repo 3cereb
 | Host | Como incorpora |
 |---|---|
 | Python (intelecto, jarvis caseiro) | `pip install cerebros` ou submodule → `from cerebros import Brain` |
-| TypeScript (openpcbot) | `npm i @inema/cerebros` (SDK ts) **ou** falar com o MCP server |
+| TypeScript (openpcbot) | `npm i @arckhe/cerebros` (SDK ts) **ou** falar com o MCP server |
 | Claude Code / Codex / Gemini CLI | instalar as **Agent Skills** do `skills/` + (opcional) MCP |
 | Qualquer outro runtime | subir `mcp/server.py` e usar as tools via **MCP** |
 | Só quer o formato | apontar o tool pro `~/.cerebros/` (pasta .md + db) — é spec aberta |
@@ -123,4 +123,4 @@ sistema sem SDK — exatamente o caminho que o gating mostrou ser o reuso padrã
 3. **Onde mora o cérebro:** `~/.cerebros/` (compartilhável entre frontends) vs dentro
    do projeto. Voto: `~/.cerebros/` pra um cérebro, vários corpos.
 4. **Política default conservadora** (quase tudo "confirmar") e o usuário solta? (sim).
-5. **Nome do pacote/repo:** `3cerebros` / `cerebros` / `@inema/cerebros`?
+5. **Nome do pacote/repo:** `3cerebros` / `cerebros` / `@arckhe/cerebros`?

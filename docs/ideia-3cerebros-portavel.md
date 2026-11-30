@@ -1,7 +1,7 @@
 # Ideia para pensar: projeto `3cerebros` — portátil, autônomo, com painel
 
 > Status: **ideia / parking lot**. Não é pra construir agora — é um ponto pra
-> pensarmos. Evolução do `cerebro-inema` (que hoje é Claude-Code-first e por
+> pensarmos. Evolução do `cerebro-arckhe` (que hoje é Claude-Code-first e por
 > comando) para algo **portátil entre runtimes, autônomo e monitorável**.
 > Capturado: 2026-06-20.
 
@@ -46,7 +46,7 @@ construir. Pesquisa feita (3 agentes web, 2026-06-20). Legenda de confiança:
 | Hermes ⚠️ | sim (alegado) | sim (cron) | sim (TG/WA/Discord…) | sim | sim |
 | agent-zero ⚠️ | sim (vetorial) | sim (multi-agente Docker) | parcial (plugin) | sim | sim (SKILL.md) |
 | OpenClaw ⚠️ | parcial (plugins) | sim (daemon, computer-use) | sim (30+ plataformas) | sim | sim (registry) |
-| **Intelecto** = `inematds/intelecto` ⚠️ | sim (SQLite FTS5 + SOUL/AGENTS/USER.md) | não | sim (Telegram) | ambíguo | ✅ excelente (já é .md-driven) — **é seu próprio projeto** |
+| **Intelecto** = `linnoff88-dev/intelecto` ⚠️ | sim (SQLite FTS5 + SOUL/AGENTS/USER.md) | não | sim (Telegram) | ambíguo | ✅ excelente (já é .md-driven) — **é seu próprio projeto** |
 
 ### Infra pronta pra REUSAR (não construir)
 - **Conectores via MCP:** Gmail (`GongRzhe/Gmail-MCP-Server`), Telegram (`chigwell/telegram-mcp`),
@@ -67,7 +67,7 @@ construir. Pesquisa feita (3 agentes web, 2026-06-20). Legenda de confiança:
 
 **Conclusão:** o que sobra de genuinamente novo é fino — **(1) a separação em 3 cérebros** (Projeto/Self/Conhecimento, que ninguém faz explícito) + **(2) autonomia governada por uma entrevista que define o que pode/não pode** + **(3) um painel operacional**. Todo o resto é **integrar/configurar** peças existentes. Então `3cerebros`, se acontecer, é **integration-first**: monta sobre MCP + Agent Skills spec + um background-agent (estilo eugeniughelbur) + brain-map, e constrói só a camada fina de política+3-cérebros+painel.
 
-**Atalho possível:** como **Intelecto** (`inematds/intelecto`) já é um agente .md-driven com memória e Telegram **e é seu**, o `3cerebros` pode nascer como uma *evolução dele* (adicionar os 3 cérebros + política), em vez de projeto do zero.
+**Atalho possível:** como **Intelecto** (`linnoff88-dev/intelecto`) já é um agente .md-driven com memória e Telegram **e é seu**, o `3cerebros` pode nascer como uma *evolução dele* (adicionar os 3 cérebros + política), em vez de projeto do zero.
 
 ## Como eu leio isso (5 frentes)
 
@@ -85,7 +85,7 @@ construir. Pesquisa feita (3 agentes web, 2026-06-20). Legenda de confiança:
 ### 2. Onboarding (instalar + usar por runtime)
 - Um instalador que detecta/pergunta o runtime e escreve os arquivos certos
   (no Claude vira `.claude/skills`, no Codex `~/.codex/skills`, no Hermes…).
-- Guia de uso por runtime — provavelmente uma landing+guia (como a do cerebro-inema)
+- Guia de uso por runtime — provavelmente uma landing+guia (como a do cerebro-arckhe)
   com abas por agente.
 
 ### 3. Modo autônomo (sem comandos) — **o pulo do gato**
@@ -115,8 +115,8 @@ construir. Pesquisa feita (3 agentes web, 2026-06-20). Legenda de confiança:
   dos que pedem API/auth (WhatsApp, redes sociais).
 
 ## Tensões / perguntas pra pensar
-1. **`3cerebros` é um projeto novo ou a v2 do `cerebro-inema`?** (portátil = reescrever
-   a camada de comando como adaptadores; talvez o cerebro-inema vire o `adapters/claude`).
+1. **`3cerebros` é um projeto novo ou a v2 do `cerebro-arckhe`?** (portátil = reescrever
+   a camada de comando como adaptadores; talvez o cerebro-arckhe vire o `adapters/claude`).
 2. **Autonomia x confiança:** qual o default — conservador (só sugere) ou ativo?
    Quem aprova o quê? A política da entrevista resolve, mas precisa ser fácil de mudar.
 3. **Painel:** local-only (lê arquivos) ou serviço (pra Hermes 24/7 numa VPS)?
@@ -128,7 +128,7 @@ construir. Pesquisa feita (3 agentes web, 2026-06-20). Legenda de confiança:
    cobre) e deixar os agentes (Hermes/AgentZero…) como adaptadores futuros?
 
 ## Relação com o que já temos
-- `cerebro-inema` = a base (3 cérebros, Claude-Code, por comando). O `3cerebros`
+- `cerebro-arckhe` = a base (3 cérebros, Claude-Code, por comando). O `3cerebros`
   pega essa base e adiciona **portabilidade + autonomia + painel + conectores**.
 - Camadas que já mapeamos servem de peça: kepano (formato), graphify (recuperação),
   brain-map (visualização → vira o painel). Ver [[comparacao-segundo-cerebros]].

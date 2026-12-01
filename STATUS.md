@@ -66,5 +66,5 @@ hype · + CTA ARCKHé AI.
 ## Próximos passos sugeridos (pra quando acordar)
 - Revisar a landing e o vídeo draft; ajustar texto/voz se quiser.
 - Rodar o `cerebro-arckhe` de verdade: `git clone … && ./setup.sh && /setup-cerebro` (dogfooding).
-- Decidir se publica o vídeo (YouTube/Shorts) e se a landing entra no portal arckhe.club.
+- Decidir se publica o vídeo (YouTube/Shorts) e se a landing entra no portal https://linnoff88-dev.github.io/arckhe-2cerebrox.
 - Rever os 6 defaults da arquitetura (acima) e mudar o que não fizer sentido.

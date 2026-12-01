@@ -57,7 +57,7 @@ O openpcbot já tem **agentes especializados** (comms, content, ops, research). 
 - `research` → destila fontes pro **Conhecimento** (`/nota`)
 - `ops` → roteia inbox, arquiva, roda saúde (**Projeto**)
 - `comms` → conectores de mensageria (ingestão pro `0-inbox/`)
-- `content` → usa o cérebro pra produzir (ponte com o portal/ARCKHé AI)
+- `content` → usa o cérebro pra produzir (ponte com o portal/ARCKHÉ AI)
 Cada um **governado pela mesma POLICY**. Isso é algo que nem o intelecto nem os
 projetos do gating têm.
 

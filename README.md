@@ -1,3 +1,5 @@
+[![arckhe-2cerebrox — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-2cerebrox/)
+
 # 2cerebrox — Estudo sobre o uso de "Segundo Cérebro"
 
 Repositório de **pesquisa e notas** sobre como construir e usar um *second brain* com LLMs (Claude Code) + Obsidian. Não é um produto — é um caderno de estudo: comparações de projetos existentes, frameworks mentais e uma proposta de arquitetura própria.

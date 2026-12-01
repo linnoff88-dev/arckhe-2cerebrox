@@ -10,7 +10,7 @@ Resumo do que rodou autônomo enquanto você dormia. Os **3 pontos** (build → 
 |---|---|---|---|
 | 0 | Repo histórico atualizado | ✅ | github.com/linnoff88-dev/arckhe-2cerebrox |
 | 1 | **BUILD** — produto cerebro-arckhe | ✅ | github.com/linnoff88-dev/cerebro-arckhe |
-| 2 | **TEACH** — landing+guia (GitHub Pages) | ✅ no ar | https://linnoff88-dev.github.io/arckhe-3cerebros/ |
+| 2 | **TEACH** — landing+guia (GitHub Pages) | ✅ no ar | https://linnoff88-dev.github.io/arckhe-2cerebrox/arckhe-3cerebros/ |
 | 3 | **PUBLISH** — vídeo explicativo | ⏳ ver §3 | ~/projetos/output/cerebro-arckhe-video |
 
 ---
@@ -38,14 +38,14 @@ Implementa a arquitetura dos 3 cérebros (decisões em aberto fechadas com defau
 6. Nomes de pasta + conteúdo em PT-BR
 
 ## 2 · TEACH — landing+guia (✅ no ar)
-Página única ARCKHé AI dark âmbar, dark/light toggle, ARCKHé AI no nav e footer.
-- **No ar:** https://linnoff88-dev.github.io/arckhe-3cerebros/ (HTTP 200 confirmado)
+Página única ARCKHÉ AI dark âmbar, dark/light toggle, ARCKHÉ AI no nav e footer.
+- **No ar:** https://linnoff88-dev.github.io/arckhe-2cerebrox/arckhe-3cerebros/ (HTTP 200 confirmado)
 - Fonte: `index.html` na raiz do cerebro-arckhe (self-contained)
 - Seções: hero (diagrama dos 3 cérebros) · o que é · como funciona · pré-requisitos · guia passo a passo (comandos reais) · exemplos · as 4 camadas · footer
 
 ## 3 · PUBLISH — vídeo explicativo (⏳)
 Projeto HyperFrames em `~/projetos/output/cerebro-arckhe-video/`.
-- **Roteiro** `SCRIPT.md` — 8 cenas + CTA ARCKHé AI, ~2:00, PT-BR
+- **Roteiro** `SCRIPT.md` — 8 cenas + CTA ARCKHÉ AI, ~2:00, PT-BR
 - **Narração** gerada (voz pf_dora, 9 WAVs em assets/audio/)
 - **Composição** `build-index.mjs` adaptada (3 cérebros), lint **0 erros**
 - **Render:** ✅ os dois formatos em alta, conferidos por frame:
@@ -54,17 +54,17 @@ Projeto HyperFrames em `~/projetos/output/cerebro-arckhe-video/`.
 - **Bug corrigido no caminho:** o template tinha overshoot de ~43s (cauda vazia,
   vídeo ia a 162s). Limitei os tweens de ambiente ao TOTAL → fecha em ~120s na CTA.
 - **Conteúdo conferido** (frames): cena 1 (hero "Seu cérebro em três"), cena 4
-  (os 3 cérebros), CTA ARCKHé AI, e frame vertical (safe zones ok).
+  (os 3 cérebros), CTA ARCKHÉ AI, e frame vertical (safe zones ok).
 
 **As 8 cenas:** 1) hook amnésia · 2) o cérebro são os arquivos / CLAUDE.md é o mapa ·
 3) 3 memórias, não misturar · 4) os 3 cérebros (Projeto/Self/Conhecimento) ·
 5) instalar é um comando · 6) as skills · 7) é real, PT-BR/Linux · 8) sobrevive ao
-hype · + CTA ARCKHé AI.
+hype · + CTA ARCKHÉ AI.
 
 ---
 
 ## Próximos passos sugeridos (pra quando acordar)
 - Revisar a landing e o vídeo draft; ajustar texto/voz se quiser.
 - Rodar o `cerebro-arckhe` de verdade: `git clone … && ./setup.sh && /setup-cerebro` (dogfooding).
-- Decidir se publica o vídeo (YouTube/Shorts) e se a landing entra no portal https://linnoff88-dev.github.io/arckhe-3cerebros/.
+- Decidir se publica o vídeo (YouTube/Shorts) e se a landing entra no portal https://linnoff88-dev.github.io/arckhe-2cerebrox/arckhe-3cerebros/.
 - Rever os 6 defaults da arquitetura (acima) e mudar o que não fizer sentido.

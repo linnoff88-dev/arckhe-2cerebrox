@@ -8,9 +8,9 @@ Resumo do que rodou autônomo enquanto você dormia. Os **3 pontos** (build → 
 
 | Ponto | O quê | Status | Onde |
 |---|---|---|---|
-| 0 | Repo histórico atualizado | ✅ | github.com/linnoff88-dev/2cerebrox |
+| 0 | Repo histórico atualizado | ✅ | github.com/linnoff88-dev/arckhe-2cerebrox |
 | 1 | **BUILD** — produto cerebro-arckhe | ✅ | github.com/linnoff88-dev/cerebro-arckhe |
-| 2 | **TEACH** — landing+guia (GitHub Pages) | ✅ no ar | https://linnoff88-dev.github.io/arckhe-2cerebrox/cerebro-arckhe |
+| 2 | **TEACH** — landing+guia (GitHub Pages) | ✅ no ar | https://linnoff88-dev.github.io/arckhe-3cerebros/ |
 | 3 | **PUBLISH** — vídeo explicativo | ⏳ ver §3 | ~/projetos/output/cerebro-arckhe-video |
 
 ---
@@ -19,7 +19,7 @@ Resumo do que rodou autônomo enquanto você dormia. Os **3 pontos** (build → 
 A pesquisa toda ficou aqui como histórico. Adicionei a §7 (camada de Visualização / brain-map) e este STATUS.md. O doc principal `docs/comparacao-segundo-cerebros.md` está com 9 seções; `docs/estrutura-3-cerebros.md` tem a proposta de arquitetura.
 
 ## 1 · BUILD — cerebro-arckhe (✅)
-Produto novo, **público**: https://github.com/linnoff88-dev/cerebro-arckhe
+Produto novo, **público**: https://github.com/linnoff88-dev/arckhe-3cerebros
 
 Implementa a arquitetura dos 3 cérebros (decisões em aberto fechadas com defaults — ver lista abaixo):
 - **Estrutura:** `0-inbox/ 1-projeto/ 2-self/ 3-conhecimento/` (vault-template)
@@ -39,7 +39,7 @@ Implementa a arquitetura dos 3 cérebros (decisões em aberto fechadas com defau
 
 ## 2 · TEACH — landing+guia (✅ no ar)
 Página única ARCKHé AI dark âmbar, dark/light toggle, ARCKHé AI no nav e footer.
-- **No ar:** https://linnoff88-dev.github.io/arckhe-2cerebrox/cerebro-arckhe/ (HTTP 200 confirmado)
+- **No ar:** https://linnoff88-dev.github.io/arckhe-3cerebros/ (HTTP 200 confirmado)
 - Fonte: `index.html` na raiz do cerebro-arckhe (self-contained)
 - Seções: hero (diagrama dos 3 cérebros) · o que é · como funciona · pré-requisitos · guia passo a passo (comandos reais) · exemplos · as 4 camadas · footer
 
@@ -66,5 +66,5 @@ hype · + CTA ARCKHé AI.
 ## Próximos passos sugeridos (pra quando acordar)
 - Revisar a landing e o vídeo draft; ajustar texto/voz se quiser.
 - Rodar o `cerebro-arckhe` de verdade: `git clone … && ./setup.sh && /setup-cerebro` (dogfooding).
-- Decidir se publica o vídeo (YouTube/Shorts) e se a landing entra no portal https://linnoff88-dev.github.io/arckhe-2cerebrox.
+- Decidir se publica o vídeo (YouTube/Shorts) e se a landing entra no portal https://linnoff88-dev.github.io/arckhe-3cerebros/.
 - Rever os 6 defaults da arquitetura (acima) e mudar o que não fizer sentido.

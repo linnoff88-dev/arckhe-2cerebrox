@@ -1,4 +1,4 @@
-[![arckhe-2cerebrox — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-2cerebrox/)
+[![arckhe-2cerebrox — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-2cerebrox/guia/)
 
 # 2cerebrox — Estudo sobre o uso de "Segundo Cérebro"
 
